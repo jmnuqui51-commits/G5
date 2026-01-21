@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+  color: white; 
+}
+
+.container {
+    width: 320px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+#toggle {
+    display: none;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form h2 {
+    text-align: center;
+}
+
+.form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form button {
+    padding: 10px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form button:hover {
+    background: #00c6fb;
+}
+
+.form label {
+    text-align: center;
+    font-size: 14px;
+    color: #007BFF;
+    cursor: pointer;
+}
+
+.register {
+    display: none;
+}
+
+/* Toggle Effect */
+#toggle:checked ~ .login {
+    display: none;
+}
+
+#toggle:checked ~ .register {
+    display: flex;
+}
+
+
